@@ -56,7 +56,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
     // =====================================
-    // RSVP KONFIRMASI WHATSAPP
+    // RSVP WHATSAPP
     // =====================================
 
     const rsvpForm = document.getElementById("rsvpForm");
@@ -67,17 +67,23 @@ document.addEventListener("DOMContentLoaded", function () {
 
             event.preventDefault();
 
-            const nama = document
-                .getElementById("name")
-                .value.trim();
+            const namaInput = document.getElementById("name");
 
-            const kehadiran = document
-                .getElementById("attendance")
-                .value;
+            const attendanceInput = document.getElementById("attendance");
 
-            const pesan = document
-                .getElementById("message")
-                .value.trim();
+            const messageInput = document.getElementById("message");
+
+
+            // Ambil data formulir
+            const nama = namaInput ? namaInput.value.trim() : "";
+
+            const kehadiran = attendanceInput
+                ? attendanceInput.value
+                : "";
+
+            const pesan = messageInput
+                ? messageInput.value.trim()
+                : "";
 
 
             // Validasi nama
@@ -85,12 +91,16 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 alert("Silakan masukkan nama Anda.");
 
+                if (namaInput) {
+                    namaInput.focus();
+                }
+
                 return;
 
             }
 
 
-            // Isi pesan WhatsApp
+            // Susun pesan WhatsApp
             const isiPesan =
 
                 "Assalamu'alaikum Wr. Wb.\n\n" +
@@ -101,19 +111,24 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 "Kehadiran: " + kehadiran + "\n" +
 
-                "Ucapan dan doa: " +
-                (pesan || "-") +
+                "Ucapan dan doa: " + (pesan || "-") +
 
                 "\n\nTerima kasih.";
 
 
-            // Buka WhatsApp
+            // Buat tautan WhatsApp
             const url =
+
                 "https://wa.me/" +
+
                 nomorWhatsApp +
+
                 "?text=" +
+
                 encodeURIComponent(isiPesan);
 
+
+            // Buka WhatsApp
             window.open(url, "_blank");
 
         });
