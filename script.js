@@ -1,138 +1,170 @@
+/* =====================================
+   WEDDING INVITATION
+   DINI & MUL
+===================================== */
 
-document.addEventListener("DOMContentLoaded", function () {
-
-    // =====================================
-    // KONFIGURASI WHATSAPP
-    // =====================================
-
-    const nomorWhatsApp = "6287836009233";
-
-
-    // =====================================
-    // NAMA TAMU OTOMATIS
-    // =====================================
-
-    const params = new URLSearchParams(window.location.search);
-
-    const namaTamu = params.get("to");
-
-    const guestName = document.getElementById("guestName");
-
-    if (namaTamu && guestName) {
-        guestName.textContent = namaTamu.trim();
-    }
+// NOMOR WHATSAPP UNTUK RSVP
+// GANTI DENGAN NOMOR WHATSAPP YANG BENAR
+const whatsappNumber = "6287836009233";
 
 
-    // =====================================
-    // BUKA UNDANGAN
-    // =====================================
+// =====================================
+// AMBIL NAMA TAMU DARI URL
+// =====================================
 
-    const cover = document.getElementById("cover");
+const urlParams = new URLSearchParams(
+    window.location.search
+);
 
-    const mainContent = document.getElementById("mainContent");
+const guestName =
+    urlParams.get("to") || "Tamu Undangan";
 
-    const openButton = document.getElementById("openInvitation");
+const guestLocation =
+    urlParams.get("lokasi") || "Di Tempat";
 
-    if (openButton) {
 
-        openButton.addEventListener("click", function () {
+// TAMPILKAN NAMA TAMU
 
-            if (cover) {
-                cover.classList.add("hidden");
-            }
+const guestNameElement =
+    document.getElementById("guestName");
 
-            if (mainContent) {
-                mainContent.classList.remove("hidden");
-            }
+const guestLocationElement =
+    document.getElementById("guestLocation");
 
-            window.scrollTo({
-                top: 0,
-                behavior: "smooth"
-            });
+if (guestNameElement) {
+    guestNameElement.textContent = guestName;
+}
 
+if (guestLocationElement) {
+    guestLocationElement.textContent =
+        guestLocation === "Di Tempat"
+            ? guestLocation
+            : "di " + guestLocation;
+}
+
+
+// =====================================
+// BUKA UNDANGAN
+// =====================================
+
+const cover = document.getElementById("cover");
+
+const mainContent =
+    document.getElementById("mainContent");
+
+const openButton =
+    document.getElementById("openInvitation");
+
+document.body.style.overflow = "hidden";
+
+if (openButton) {
+
+    openButton.addEventListener("click", function () {
+
+        cover.classList.add("hide");
+
+        mainContent.classList.add("show");
+
+        document.body.style.overflow = "auto";
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
         });
 
-    }
+    });
+
+}
 
 
-    // =====================================
-    // RSVP WHATSAPP
-    // =====================================
+// =====================================
+// RSVP WHATSAPP
+// =====================================
 
-    const rsvpForm = document.getElementById("rsvpForm");
+const sendRSVP =
+    document.getElementById("sendRSVP");
 
-    if (rsvpForm) {
+if (sendRSVP) {
 
-        rsvpForm.addEventListener("submit", function (event) {
+    sendRSVP.addEventListener("click", function () {
 
-            event.preventDefault();
+        const name = document
+            .getElementById("rsvpName")
+            .value.trim();
 
-            const namaInput = document.getElementById("name");
+        const attendance = document
+            .getElementById("attendance")
+            .value;
 
-            const attendanceInput = document.getElementById("attendance");
-
-            const messageInput = document.getElementById("message");
-
-
-            // Ambil data formulir
-            const nama = namaInput ? namaInput.value.trim() : "";
-
-            const kehadiran = attendanceInput
-                ? attendanceInput.value
-                : "";
-
-            const pesan = messageInput
-                ? messageInput.value.trim()
-                : "";
+        const message = document
+            .getElementById("rsvpMessage")
+            .value.trim();
 
 
-            // Validasi nama
-            if (!nama) {
+        // VALIDASI NAMA
 
-                alert("Silakan masukkan nama Anda.");
+        if (name === "") {
 
-                if (namaInput) {
-                    namaInput.focus();
-                }
+            alert("Silakan masukkan nama Anda terlebih dahulu.");
 
-                return;
+            document.getElementById("rsvpName").focus();
 
-            }
+            return;
+        }
 
 
-            // Susun pesan WhatsApp
-            const isiPesan =
+        // VALIDASI NOMOR WHATSAPP
 
-                "Assalamu'alaikum Wr. Wb.\n\n" +
+        if (whatsappNumber.includes("X")) {
 
-                "*Konfirmasi Undangan Pernikahan Dini & Mul*\n\n" +
+            alert(
+                "Nomor WhatsApp pemilik undangan belum diatur."
+            );
 
-                "Nama: " + nama + "\n" +
-
-                "Kehadiran: " + kehadiran + "\n" +
-
-                "Ucapan dan doa: " + (pesan || "-") +
-
-                "\n\nTerima kasih.";
+            return;
+        }
 
 
-            // Buat tautan WhatsApp
-            const url =
+        // SUSUN PESAN WHATSAPP
 
-                "https://wa.me/" +
+        const whatsappMessage =
+`Assalamualaikum Warahmatullahi Wabarakatuh.
 
-                nomorWhatsApp +
+Konfirmasi Kehadiran Undangan Pernikahan Dini & Mul.
 
-                "?text=" +
+Nama: ${name}
 
-                encodeURIComponent(isiPesan);
+Nama Tamu Undangan: ${guestName}
+
+Lokasi Tamu: ${guestLocation}
+
+Konfirmasi Kehadiran: ${attendance}
+
+Ucapan dan Doa:
+${message || "Semoga menjadi keluarga yang sakinah, mawaddah, warahmah."}
+
+Terima kasih.
+
+Wassalamualaikum Warahmatullahi Wabarakatuh.`;
 
 
-            // Buka WhatsApp
-            window.open(url, "_blank");
+        // BUAT LINK WHATSAPP
 
-        });
+        const whatsappURL =
+            "https://wa.me/" +
+            whatsappNumber +
+            "?text=" +
+            encodeURIComponent(whatsappMessage);
 
-    }
 
-});
+        // BUKA WHATSAPP
+
+        window.open(
+            whatsappURL,
+            "_blank",
+            "noopener,noreferrer"
+        );
+
+    });
+
+}

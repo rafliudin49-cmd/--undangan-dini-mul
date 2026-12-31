@@ -8,518 +8,338 @@
 
     <title>Wedding Invitation | Dini & Mul</title>
 
-    <!-- GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-    <!-- FONT AWESOME -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-
-    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- COVER UNDANGAN -->
-    <div class="cover" id="cover">
+    <!-- COVER -->
 
-        <div class="cover-decoration"></div>
+    <section class="cover" id="cover">
+        <div class="cover-frame">
+            <div class="ornament">❧ ✦ ❧</div>
 
-        <div class="cover-content">
+            <p class="eyebrow">THE WEDDING OF</p>
 
-            <div class="top-ornament">✦ ❧ ✦</div>
-
-            <p class="cover-subtitle">THE WEDDING INVITATION</p>
-
-            <h1 class="cover-names script">
+            <h1 class="cover-title">
                 Dini <span>&</span> Mul
             </h1>
 
-            <div class="gold-divider"></div>
+            <div class="gold-line"></div>
 
             <p class="cover-date">16 JANUARI 2027</p>
 
-            <div class="guest-box">
+            <p class="guest-label">Kepada Yth.</p>
 
-                <p>Kepada Yth.</p>
+            <h2 id="guestName">Tamu Undangan</h2>
 
-                <h2 id="guestName">Bapak/Ibu/Saudara/i</h2>
+            <p id="guestLocation">Di Tempat</p>
 
-                <p class="guest-note">
-                    Dengan penuh hormat, kami mengundang Anda
-                    untuk hadir di hari bahagia kami.
-                </p>
-
-            </div>
-
-            <button class="gold-button" id="openInvitation" type="button">
-                <i class="fa-solid fa-envelope-open-text"></i>
-                Buka Undangan
+            <button id="openInvitation" class="gold-button">
+                ✉ BUKA UNDANGAN
             </button>
 
-            <div class="cover-alumni">
-                <span>ALUMNI SDN BANJAR AGUNG 4</span>
-                <strong>ANGKATAN 2018</strong>
-            </div>
-
-            <div class="bottom-ornament">✦ ❧ ✦</div>
-
+            <p class="cover-note">
+                Tanpa mengurangi rasa hormat,
+                kami bermaksud mengundang Anda.
+            </p>
         </div>
-    </div>
+    </section>
 
 
-    <!-- ISI UTAMA WEBSITE -->
-    <main id="mainContent" class="hidden">
+    <!-- WEBSITE UTAMA -->
 
-        <!-- NAVBAR -->
+    <main id="mainContent">
+
         <nav class="navbar">
-
-            <a href="#home" class="logo">
-                D<span>&</span>M
-            </a>
+            <a href="#home" class="brand">D <span>&</span> M</a>
 
             <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#mempelai">Mempelai</a>
-                <a href="#acara">Acara</a>
-                <a href="#lokasi">Lokasi</a>
+                <a href="#home">Beranda</a>
+                <a href="#couple">Mempelai</a>
+                <a href="#event">Acara</a>
+                <a href="#location">Lokasi</a>
                 <a href="#rsvp">RSVP</a>
             </div>
-
         </nav>
 
 
         <!-- HERO -->
+
         <section class="hero" id="home">
+            <div class="hero-inner">
+                <div class="ornament">❧ ✦ ❧</div>
 
-            <div class="hero-overlay"></div>
+                <p class="eyebrow">THE WEDDING CELEBRATION</p>
 
-            <div class="hero-content">
-
-                <p class="arabic">
-                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
-                </p>
-
-                <p class="hero-small script">
-                    The Wedding Of
-                </p>
-
-                <h1 class="script hero-title">
-                    Dini <span>&</span> Mul
+                <h1>
+                    Andini <span>&</span> Mulyadi
                 </h1>
 
-                <div class="gold-divider"></div>
+                <div class="gold-line"></div>
 
                 <p class="hero-date">
                     SABTU, 16 JANUARI 2027
                 </p>
 
-                <p class="hero-description">
-                    Dengan memohon rahmat dan ridho Allah SWT,
-                    kami bermaksud menyelenggarakan acara
-                    syukuran pernikahan putra-putri kami.
+                <p>
+                    Dengan penuh rasa syukur,
+                    kami mengundang Anda untuk menjadi
+                    bagian dari hari bahagia kami.
                 </p>
-
-                <a href="#mempelai" class="scroll-link">
-                    Lihat Undangan
-                    <i class="fa-solid fa-arrow-down"></i>
-                </a>
-
             </div>
-
-            <div class="hero-decoration decoration-one">✧</div>
-            <div class="hero-decoration decoration-two">✧</div>
-
         </section>
 
 
-        <!-- SALAM PEMBUKA -->
-        <section class="greeting section-padding">
+        <!-- PEMBUKAAN -->
 
-            <span class="section-ornament">❧ ✦ ❧</span>
+        <section class="section opening">
+            <p class="eyebrow">ASSALAMUALAIKUM WARAHMATULLAHI WABARAKATUH</p>
 
-            <p class="section-label">
-                ASSALAMU'ALAIKUM WARAHMATULLAHI WABARAKATUH
-            </p>
+            <h2>Dengan Memohon Rahmat dan Ridho Allah SWT</h2>
 
-            <h2 class="script greeting-title">
-                Bismillah
-            </h2>
+            <div class="ornament">✦ ❧ ✦</div>
 
             <p>
                 Dengan memohon rahmat dan ridho Allah SWT,
-                kami mengundang Bapak/Ibu/Saudara/i untuk hadir
+                kami bermaksud mengundang Bapak/Ibu/Saudara/i
                 dalam acara syukuran pernikahan putra-putri kami.
-            </p>
-
-            <p class="greeting-names script">
-                Andini Ramadani <span>&</span> Mulyadi
             </p>
 
             <p>
                 Merupakan suatu kehormatan dan kebahagiaan
-                bagi kami apabila Bapak/Ibu/Saudara/i berkenan
-                hadir untuk memberikan doa restu.
+                bagi kami apabila Bapak/Ibu/Saudara/i
+                berkenan hadir untuk memberikan doa restu.
             </p>
-
-            <p class="section-label closing">
-                WASSALAMU'ALAIKUM WARAHMATULLAHI WABARAKATUH
-            </p>
-
         </section>
 
 
-        <!-- KEDUA MEMPELAI -->
-        <section class="couple section-padding" id="mempelai">
+        <!-- MEMPELAI -->
 
-            <p class="section-label">
-                THE BRIDE & THE GROOM
-            </p>
+        <section class="section couple" id="couple">
+            <p class="eyebrow">THE BRIDE & THE GROOM</p>
 
-            <h2 class="section-title">
-                Kedua Mempelai
-            </h2>
+            <h2>Kedua Mempelai</h2>
+
+            <div class="ornament">✦ ❧ ✦</div>
 
             <div class="couple-container">
 
-                <!-- MEMPELAI WANITA -->
-                <article class="person-card">
+                <article class="person">
+                    <div class="person-symbol">✿</div>
 
-                    <div class="person-circle">
-                        <span>D</span>
-                    </div>
+                    <h3>Andini Ramadani</h3>
 
-                    <h3 class="script">
-                        Andini Ramadani
-                    </h3>
+                    <p class="nickname">Dini</p>
 
-                    <p class="nickname">(Dini)</p>
+                    <div class="person-line"></div>
 
-                    <div class="small-divider"></div>
-
-                    <p>Putri pertama dari</p>
-
-                    <p class="parent-name">
-                        Ibu Ayahnah/Anah & Ibu Nurhayati
+                    <p>
+                        Putri pertama Ibu Anah
+                        dan Ibu Nurhayati (Ibu Sambung)
                     </p>
 
-                    <p class="origin">
-                        (Ibu Sambung) · Serang
-                    </p>
-
+                    <p class="family-location">Serang</p>
                 </article>
 
+                <div class="couple-symbol">&</div>
 
-                <div class="couple-ampersand script">
-                    &
-                </div>
+                <article class="person">
+                    <div class="person-symbol">❧</div>
 
+                    <h3>Mulyadi</h3>
 
-                <!-- MEMPELAI PRIA -->
-                <article class="person-card">
+                    <p class="nickname">Mul</p>
 
-                    <div class="person-circle">
-                        <span>M</span>
-                    </div>
+                    <div class="person-line"></div>
 
-                    <h3 class="script">
-                        Mulyadi
-                    </h3>
-
-                    <p class="nickname">(Mul)</p>
-
-                    <div class="small-divider"></div>
-
-                    <p>Putra kedua dari</p>
-
-                    <p class="parent-name">
-                        Bpk. Hodi (Alm) & Ibu Hayera
+                    <p>
+                        Putra kedua Bapak Hodi (Alm.)
+                        dan Ibu Hayera
                     </p>
 
-                    <p class="origin">
-                        Madura
-                    </p>
-
+                    <p class="family-location">Madura</p>
                 </article>
 
             </div>
-
         </section>
 
 
-        <!-- WAKTU DAN ACARA -->
-        <section class="event section-padding" id="acara">
+        <!-- AYAT -->
 
-            <p class="section-label">
-                SAVE THE DATE
-            </p>
-
-            <h2 class="section-title">
-                Waktu & Acara
-            </h2>
-
-            <!-- TANGGAL -->
-            <div class="date-box">
-
-                <p class="date-day">SABTU</p>
-
-                <h3>16</h3>
-
-                <p class="date-month">
-                    JANUARI 2027
+        <section class="quote-section">
+            <div class="quote-inner">
+                <p class="arabic">
+                    وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ
+                    مِنْ أَنْفُسِكُمْ أَزْوَاجًا
                 </p>
 
-                <div class="small-divider"></div>
+                <h2>
+                    "Dan di antara tanda-tanda kekuasaan-Nya
+                    ialah Dia menciptakan pasangan-pasangan
+                    untukmu dari jenismu sendiri."
+                </h2>
 
-                <p class="date-hijri">
-                    7 Sya'ban 1448 H
-                </p>
-
+                <p>QS. Ar-Rum: 21</p>
             </div>
+        </section>
 
 
-            <!-- DETAIL ACARA -->
+        <!-- ACARA -->
+
+        <section class="section event" id="event">
+            <p class="eyebrow">SAVE THE DATE</p>
+
+            <h2>Waktu & Acara</h2>
+
+            <div class="ornament">✦ ❧ ✦</div>
+
+            <h3 class="event-date">Sabtu, 16 Januari 2027</h3>
+
             <div class="event-container">
 
                 <article class="event-card">
-
-                    <i class="fa-solid fa-ring"></i>
+                    <div class="event-icon">✧</div>
 
                     <h3>Akad Nikah</h3>
 
-                    <p>09.00 WIB</p>
+                    <div class="gold-line"></div>
 
-                    <span>Sampai selesai</span>
+                    <p class="event-time">09.00 WIB</p>
 
+                    <p>Sampai selesai</p>
                 </article>
 
-
                 <article class="event-card">
-
-                    <i class="fa-solid fa-champagne-glasses"></i>
+                    <div class="event-icon">❧</div>
 
                     <h3>Resepsi</h3>
 
-                    <p>10.00 WIB</p>
+                    <div class="gold-line"></div>
 
-                    <span>Sampai selesai</span>
+                    <p class="event-time">10.00 WIB</p>
 
+                    <p>Sampai selesai</p>
                 </article>
 
             </div>
 
+            <p class="event-note">
+                7 Sya'ban 1448 H
+            </p>
         </section>
 
 
-        <!-- LOKASI ACARA -->
-        <section class="location section-padding" id="lokasi">
+        <!-- LOKASI -->
 
-            <p class="section-label">
-                WHERE TO FIND US
-            </p>
+        <section class="section location" id="location">
+            <p class="eyebrow">WEDDING LOCATION</p>
 
-            <h2 class="section-title">
-                Lokasi Acara
-            </h2>
+            <h2>Lokasi Acara</h2>
+
+            <div class="ornament">✦ ❧ ✦</div>
 
             <div class="location-card">
-
-                <div class="location-icon">
-                    <i class="fa-solid fa-location-dot"></i>
-                </div>
+                <div class="location-icon">⌖</div>
 
                 <h3>Kediaman Mempelai Wanita</h3>
 
                 <p>
-                    Lingk. Cigebug RT 02/RW 01,<br>
-                    Kel. Banjar Agung, Kec. Cipocok Jaya,<br>
-                    Kota Serang, Banten.
+                    Lingk. Cigebug RT 02/RW 01,
+                    Kel. Banjar Agung,
+                    Kec. Cipocok Jaya,
+                    Kota Serang - Banten.
                 </p>
 
                 <a
-                    href="https://www.google.com/maps/search/?api=1&query=Lingk.+Cigebug+RT+02+RW+01+Banjar+Agung+Cipocok+Jaya+Kota+Serang+Banten"
-                    target="_blank"
-                    rel="noopener noreferrer"
                     class="gold-button map-button"
-                >
-                    <i class="fa-solid fa-map-location-dot"></i>
-                    Buka Google Maps
+                    href="https://www.google.com/maps/search/?api=1&query=Lingkungan+Cigebug+RT+02+RW+01+Kelurahan+Banjar+Agung+Cipocok+Jaya+Kota+Serang+Banten"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    LIHAT LOKASI
                 </a>
-
             </div>
-
-        </section>
-
-
-        <!-- AYAT PERNIKAHAN -->
-        <section class="quote-section section-padding">
-
-            <span class="quote-mark">“</span>
-
-            <p>
-                Dan di antara tanda-tanda kekuasaan-Nya ialah
-                diciptakan-Nya untukmu pasangan hidup dari jenismu
-                sendiri supaya kamu mendapat ketenangan hati dan
-                dijadikan-Nya kasih sayang di antara kamu.
-            </p>
-
-            <h3>QS. Ar-Rum: 21</h3>
-
         </section>
 
 
         <!-- RSVP -->
-        <section class="rsvp section-padding" id="rsvp">
 
-            <p class="section-label">
-                YOUR PRESENCE IS OUR JOY
+        <section class="section rsvp" id="rsvp">
+            <p class="eyebrow">YOUR PRESENCE IS OUR HAPPINESS</p>
+
+            <h2>Konfirmasi Kehadiran</h2>
+
+            <div class="ornament">✦ ❧ ✦</div>
+
+            <p>
+                Kami berharap Anda dapat hadir
+                dan memberikan doa restu.
             </p>
 
-            <h2 class="section-title">
-                RSVP & Ucapan
-            </h2>
+            <div class="rsvp-form">
 
-            <p class="rsvp-description">
-                Berikan konfirmasi kehadiran dan doa terbaik
-                untuk kedua mempelai.
-            </p>
+                <label for="rsvpName">Nama Anda</label>
 
-            <form id="rsvpForm">
+                <input
+                    type="text"
+                    id="rsvpName"
+                    placeholder="Masukkan nama Anda">
 
-                <div class="form-group">
+                <label for="attendance">Konfirmasi Kehadiran</label>
 
-                    <label for="name">
-                        Nama Lengkap
-                    </label>
+                <select id="attendance">
+                    <option value="Hadir">InsyaAllah Hadir</option>
+                    <option value="Tidak Hadir">Mohon Maaf, Tidak Bisa Hadir</option>
+                </select>
 
-                    <input
-                        type="text"
-                        id="name"
-                        name="name"
-                        placeholder="Masukkan nama Anda"
-                        required
-                    >
+                <label for="rsvpMessage">Ucapan dan Doa</label>
 
-                </div>
+                <textarea
+                    id="rsvpMessage"
+                    placeholder="Tuliskan ucapan dan doa..."></textarea>
 
-
-                <div class="form-group">
-
-                    <label for="attendance">
-                        Konfirmasi Kehadiran
-                    </label>
-
-                    <select id="attendance" name="attendance" required>
-
-                        <option value="InsyaAllah hadir">
-                            InsyaAllah hadir
-                        </option>
-
-                        <option value="Belum dapat hadir">
-                            Belum dapat hadir
-                        </option>
-
-                    </select>
-
-                </div>
-
-
-                <div class="form-group">
-
-                    <label for="message">
-                        Ucapan & Doa
-                    </label>
-
-                    <textarea
-                        id="message"
-                        name="message"
-                        rows="5"
-                        placeholder="Tuliskan ucapan dan doa terbaik..."
-                    ></textarea>
-
-                </div>
-
-
-                <button
-                    type="submit"
-                    class="gold-button submit-button"
-                >
-                    <i class="fa-brands fa-whatsapp"></i>
-                    Kirim Konfirmasi
+                <button id="sendRSVP" class="gold-button">
+                    KIRIM MELALUI WHATSAPP
                 </button>
 
-            </form>
-
+            </div>
         </section>
 
 
-        <!-- ALUMNI -->
-        <section class="alumni-section">
+        <!-- PENUTUP -->
 
-            <div class="alumni-decoration">
-                ✦ ❧ ✦
-            </div>
+        <section class="section closing">
+            <div class="ornament">❧ ✦ ❧</div>
 
-            <p class="alumni-heading">
-                SPECIAL INVITATION
-            </p>
-
-            <h2>
-                ALUMNI SDN BANJAR AGUNG 4
-            </h2>
-
-            <h3>
-                ANGKATAN 2018
-            </h3>
+            <h2>Mohon Do'a Restu</h2>
 
             <p>
-                Satu angkatan, banyak kenangan,
-                semoga dapat berkumpul kembali
-                dalam kebahagiaan.
+                Atas kehadiran dan doa restunya,
+                kami mengucapkan terima kasih.
             </p>
 
+            <p class="closing-salam">
+                Wassalamu'alaikum Warahmatullahi Wabarakatuh
+            </p>
+
+            <h2 class="closing-names">Dini <span>&</span> Mul</h2>
+
+            <p>16 JANUARI 2027</p>
         </section>
 
 
-        <!-- FOOTER -->
-        <footer class="footer">
-
-            <div class="footer-ornament">
-                ✦ ❧ ✦
-            </div>
-
-            <h2 class="script">
-                Dini & Mul
-            </h2>
-
-            <p>
-                Terima kasih atas doa dan restu yang diberikan.
-            </p>
-
-            <p class="footer-date">
-                16 JANUARI 2027
-            </p>
-
-            <div class="footer-line"></div>
-
-            <p class="copyright">
-                © 2027 Dini & Mul Wedding Invitation
-            </p>
-
-            <p class="footer-credit">
-                Made with love for a beautiful moment
-            </p>
-
+        <footer>
+            <p>© 2027 Wedding Invitation Dini & Mul</p>
+            <p>Made with love and gratitude.</p>
         </footer>
 
     </main>
 
-
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
-
 </body>
 </html>
