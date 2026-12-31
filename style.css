@@ -1,184 +1,40 @@
-
-/* =========================================
-   ALUMNI SECTION
-========================================= */
-
-.alumni-section {
-    width: 100%;
-    padding: 75px 22px 65px;
-    background: var(--cream);
-    color: var(--dark);
-    text-align: center;
-    overflow: hidden;
-}
-
-.alumni-decoration {
-    color: #b18b43;
-    font-size: 30px;
-    margin-bottom: 20px;
-    line-height: 1.5;
-}
-
-.alumni-heading {
-    color: #aa8841;
-    font-size: 13px;
-    font-weight: 500;
-    letter-spacing: 3px;
-    margin-bottom: 18px;
-}
-
-.alumni-section h2 {
-    max-width: 750px;
-    margin: 0 auto 10px;
-    color: var(--navy);
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(22px, 4vw, 34px);
-    line-height: 1.5;
-    overflow-wrap: break-word;
-}
-
-.alumni-section h3 {
-    color: #b18b43;
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(18px, 3vw, 25px);
-    letter-spacing: 2px;
-    margin-bottom: 20px;
-}
-
-.alumni-section > p:last-child {
-    max-width: 650px;
-    margin: 0 auto;
-    color: #625e56;
-    font-size: 15px;
-    line-height: 2;
-}
-
-
-/* =========================================
-   FOOTER
-========================================= */
-
-.footer {
-    width: 100%;
-    padding: 55px 22px 40px;
-    background: var(--cream-dark);
-    color: var(--dark);
-    text-align: center;
-    border-top: 1px solid var(--border-gold);
-    overflow: hidden;
-}
-
-.footer-ornament {
-    color: #b18b43;
-    font-size: 30px;
-    line-height: 1.5;
-    margin-bottom: 15px;
-}
-
-.footer h2 {
-    color: var(--navy);
-    font-size: clamp(45px, 8vw, 65px);
-    line-height: 1.5;
-    margin-bottom: 15px;
-}
-
-.footer > p {
-    max-width: 650px;
-    margin: 12px auto;
-    font-size: 14px;
-    line-height: 1.9;
-    color: #625e56;
-}
-
-.footer .footer-date {
-    color: #a17e38;
-    font-size: 13px;
-    font-weight: 600;
-    letter-spacing: 3px;
-    margin-top: 18px;
-}
-
-.footer-line {
-    width: 100%;
-    max-width: 180px;
-    height: 1px;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        var(--gold),
-        transparent
-    );
-    margin: 25px auto;
-}
-
-.footer .copyright {
-    font-size: 12px;
-    color: #77736b;
-    margin-top: 15px;
-}
-
-.footer .footer-credit {
-    font-size: 11px;
-    color: #999184;
-    letter-spacing: 1px;
-    margin-top: 5px;
-}
-
-
-/* =========================================
-   ALUMNI & FOOTER RESPONSIVE
-========================================= */
-
-@media (max-width: 768px) {
-
-    .alumni-section {
-        padding: 60px 22px 50px;
-    }
-
-    .alumni-heading {
-        font-size: 11px;
-        letter-spacing: 2px;
-    }
-
-    .alumni-section > p:last-child {
-        font-size: 13px;
-        line-height: 2;
-    }
-
-    .footer {
-        padding: 45px 20px 35px;
-    }
-
-    .footer h2 {
-        font-size: 52px;
-    }
-
-    .footer > p {
-        font-size: 13px;
+        letter-spacing: 2.5px;
     }
 
     .footer .copyright {
-        font-size: 11px;
+        font-size: 10px;
     }
 
     .footer .footer-credit {
-        font-size: 10px;
-        line-height: 1.8;
+        font-size: 9px;
+        letter-spacing: 0.4px;
     }
 }
 
 @media (max-width: 380px) {
-
-    .alumni-section h2 {
-        font-size: 21px;
-    }
-
-    .footer h2 {
-        font-size: 45px;
-    }
-
-    .footer {
+    main#mainContent > .alumni-section {
         padding-left: 16px;
         padding-right: 16px;
+    }
+
+    .alumni-heading {
+        letter-spacing: 2px;
+    }
+
+    .alumni-section h2 {
+        font-size: 20px;
+    }
+
+    .alumni-section h3 {
+        font-size: 16px;
+    }
+
+    main#mainContent > footer.footer {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .footer h2.script {
+        font-size: 46px;
     }
 }
